@@ -1,2 +1,4 @@
 Este es mi primer archivo de texto.
 Estoy realizando una práctica de GitHub.
+
+Este texto fue agregado posteriormente.

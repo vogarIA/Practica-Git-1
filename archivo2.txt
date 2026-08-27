@@ -1,2 +1,4 @@
 Este es mi segundo archivo de texto.
 Estoy aprendiendo a utilizar repositorios en GitHub.
+Esta es una actualización del archivo.
+La práctica consiste en aprender el manejo básico de GitHub.

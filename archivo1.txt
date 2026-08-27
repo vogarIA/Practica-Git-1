@@ -2,3 +2,4 @@ Este es mi primer archivo de texto.
 Estoy realizando una práctica de GitHub.
 
 Este texto fue agregado posteriormente.
+Este archivo fue modificado desde la rama desarrollo.
